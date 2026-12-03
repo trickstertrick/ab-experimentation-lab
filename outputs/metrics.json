@@ -1,0 +1,298 @@
+{
+  "seed": 42,
+  "power_analysis": {
+    "two_proportion_z_test": {
+      "p_control": 0.1,
+      "mde": 0.015,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "sample_size_per_arm": 6693,
+      "total_sample_size": 13386,
+      "analytical_power": 0.8,
+      "mc_empirical_power": 0.7928,
+      "mc_abs_diff": 0.0072,
+      "n_simulations": 5000
+    },
+    "welch_t_test": {
+      "delta": 2.5,
+      "sd_control": 15.0,
+      "sd_treatment": 18.0,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "sample_size_per_arm": 691,
+      "total_sample_size": 1382,
+      "analytical_power": 0.8003,
+      "mc_empirical_power": 0.7984,
+      "mc_abs_diff": 0.0019,
+      "n_simulations": 5000
+    }
+  },
+  "peeking_vs_sequential": {
+    "alpha": 0.05,
+    "n_per_arm_total": 3000,
+    "n_trials_per_k": 3000,
+    "sweep_by_looks": [
+      {
+        "n_looks": 1,
+        "n_trials": 3000,
+        "naive_fpr": 0.044,
+        "obf_fpr": 0.044,
+        "pocock_fpr": 0.044,
+        "fixed_horizon_fpr": 0.044
+      },
+      {
+        "n_looks": 2,
+        "n_trials": 3000,
+        "naive_fpr": 0.0813,
+        "obf_fpr": 0.0457,
+        "pocock_fpr": 0.051,
+        "fixed_horizon_fpr": 0.0467
+      },
+      {
+        "n_looks": 5,
+        "n_trials": 3000,
+        "naive_fpr": 0.145,
+        "obf_fpr": 0.0527,
+        "pocock_fpr": 0.05,
+        "fixed_horizon_fpr": 0.0513
+      },
+      {
+        "n_looks": 10,
+        "n_trials": 3000,
+        "naive_fpr": 0.1923,
+        "obf_fpr": 0.0547,
+        "pocock_fpr": 0.0583,
+        "fixed_horizon_fpr": 0.0507
+      },
+      {
+        "n_looks": 15,
+        "n_trials": 3000,
+        "naive_fpr": 0.2287,
+        "obf_fpr": 0.0573,
+        "pocock_fpr": 0.056,
+        "fixed_horizon_fpr": 0.059
+      },
+      {
+        "n_looks": 20,
+        "n_trials": 3000,
+        "naive_fpr": 0.2487,
+        "obf_fpr": 0.0497,
+        "pocock_fpr": 0.048,
+        "fixed_horizon_fpr": 0.047
+      },
+      {
+        "n_looks": 30,
+        "n_trials": 3000,
+        "naive_fpr": 0.2803,
+        "obf_fpr": 0.0553,
+        "pocock_fpr": 0.0517,
+        "fixed_horizon_fpr": 0.0543
+      }
+    ],
+    "obf_boundaries_k10": [
+      6.198,
+      4.3826,
+      3.5819,
+      3.1189,
+      2.8156,
+      2.5996,
+      2.4371,
+      2.3096,
+      2.2067,
+      2.1217
+    ],
+    "pocock_boundaries_k10": [
+      2.6551,
+      2.6232,
+      2.5896,
+      2.5621,
+      2.5397,
+      2.5214,
+      2.5061,
+      2.4931,
+      2.4819,
+      2.4722
+    ]
+  },
+  "cuped_variance_reduction": {
+    "n_per_arm": 500,
+    "true_effect": 0.1,
+    "n_trials_per_rho": 2000,
+    "max_abs_ratio_error": 0.0089,
+    "by_correlation": [
+      {
+        "rho": 0.0,
+        "theoretical_variance_ratio": 1.0,
+        "empirical_variance_ratio": 0.9991,
+        "abs_ratio_error": 0.0009,
+        "theoretical_variance_reduction_pct": 0.0,
+        "empirical_variance_reduction_pct": 0.09,
+        "effective_sample_multiplier": 1.0,
+        "raw_mean_ate": 0.0967,
+        "cuped_mean_ate": 0.0967,
+        "raw_power": 0.3315,
+        "cuped_power": 0.332
+      },
+      {
+        "rho": 0.2,
+        "theoretical_variance_ratio": 0.96,
+        "empirical_variance_ratio": 0.9591,
+        "abs_ratio_error": 0.0009,
+        "theoretical_variance_reduction_pct": 4.0,
+        "empirical_variance_reduction_pct": 4.09,
+        "effective_sample_multiplier": 1.04,
+        "raw_mean_ate": 0.0993,
+        "cuped_mean_ate": 0.0994,
+        "raw_power": 0.357,
+        "cuped_power": 0.358
+      },
+      {
+        "rho": 0.4,
+        "theoretical_variance_ratio": 0.84,
+        "empirical_variance_ratio": 0.8472,
+        "abs_ratio_error": 0.0072,
+        "theoretical_variance_reduction_pct": 16.0,
+        "empirical_variance_reduction_pct": 15.28,
+        "effective_sample_multiplier": 1.18,
+        "raw_mean_ate": 0.1015,
+        "cuped_mean_ate": 0.1013,
+        "raw_power": 0.372,
+        "cuped_power": 0.409
+      },
+      {
+        "rho": 0.6,
+        "theoretical_variance_ratio": 0.64,
+        "empirical_variance_ratio": 0.6449,
+        "abs_ratio_error": 0.0049,
+        "theoretical_variance_reduction_pct": 36.0,
+        "empirical_variance_reduction_pct": 35.51,
+        "effective_sample_multiplier": 1.55,
+        "raw_mean_ate": 0.1001,
+        "cuped_mean_ate": 0.0999,
+        "raw_power": 0.359,
+        "cuped_power": 0.4995
+      },
+      {
+        "rho": 0.75,
+        "theoretical_variance_ratio": 0.4375,
+        "empirical_variance_ratio": 0.4376,
+        "abs_ratio_error": 0.0001,
+        "theoretical_variance_reduction_pct": 56.25,
+        "empirical_variance_reduction_pct": 56.24,
+        "effective_sample_multiplier": 2.28,
+        "raw_mean_ate": 0.0999,
+        "cuped_mean_ate": 0.1,
+        "raw_power": 0.3555,
+        "cuped_power": 0.666
+      },
+      {
+        "rho": 0.85,
+        "theoretical_variance_ratio": 0.2775,
+        "empirical_variance_ratio": 0.2864,
+        "abs_ratio_error": 0.0089,
+        "theoretical_variance_reduction_pct": 72.25,
+        "empirical_variance_reduction_pct": 71.36,
+        "effective_sample_multiplier": 3.49,
+        "raw_mean_ate": 0.1018,
+        "cuped_mean_ate": 0.1003,
+        "raw_power": 0.3665,
+        "cuped_power": 0.843
+      },
+      {
+        "rho": 0.9,
+        "theoretical_variance_ratio": 0.19,
+        "empirical_variance_ratio": 0.1941,
+        "abs_ratio_error": 0.0041,
+        "theoretical_variance_reduction_pct": 81.0,
+        "empirical_variance_reduction_pct": 80.59,
+        "effective_sample_multiplier": 5.15,
+        "raw_mean_ate": 0.0978,
+        "cuped_mean_ate": 0.099,
+        "raw_power": 0.3475,
+        "cuped_power": 0.9405
+      }
+    ]
+  },
+  "bayesian_ab": {
+    "showcase_experiment": {
+      "visitors_a": 5000,
+      "conversions_a": 500,
+      "visitors_b": 5000,
+      "conversions_b": 545,
+      "mean_a": 0.10016,
+      "mean_b": 0.10916,
+      "prob_b_beats_a_exact": 0.9293,
+      "prob_b_beats_a_mc": 0.9299,
+      "expected_loss_choosing_b": 0.000189,
+      "expected_loss_choosing_a": 0.009168,
+      "lift_ci_95": [
+        -0.00295,
+        0.02098
+      ],
+      "decision": "Ship B"
+    },
+    "expected_loss_calibration": {
+      "prior_alpha": 10.0,
+      "prior_beta": 190.0,
+      "n_per_arm": 1000,
+      "n_trials": 2500,
+      "overall_mean_predicted_loss": 0.000747,
+      "overall_mean_realized_regret": 0.000708,
+      "overall_calibration_abs_diff": 3.9e-05,
+      "overall_decision_accuracy": 0.8696,
+      "by_threshold": [
+        {
+          "loss_threshold": 0.0005,
+          "decision_rate": 0.604,
+          "mean_predicted_loss": 0.0001,
+          "mean_realized_regret": 0.000124,
+          "regret_below_threshold": true,
+          "decision_accuracy": 0.9695
+        },
+        {
+          "loss_threshold": 0.001,
+          "decision_rate": 0.7172,
+          "mean_predicted_loss": 0.000198,
+          "mean_realized_regret": 0.000187,
+          "regret_below_threshold": true,
+          "decision_accuracy": 0.9543
+        },
+        {
+          "loss_threshold": 0.002,
+          "decision_rate": 0.8548,
+          "mean_predicted_loss": 0.000401,
+          "mean_realized_regret": 0.000413,
+          "regret_below_threshold": true,
+          "decision_accuracy": 0.9158
+        },
+        {
+          "loss_threshold": 0.005,
+          "decision_rate": 1.0,
+          "mean_predicted_loss": 0.000747,
+          "mean_realized_regret": 0.000708,
+          "regret_below_threshold": true,
+          "decision_accuracy": 0.8696
+        }
+      ]
+    }
+  },
+  "multiple_testing": {
+    "n_hypotheses": 20,
+    "n_true_effects": 5,
+    "alpha": 0.05,
+    "n_trials": 2500,
+    "global_null_unadjusted_fwer": 0.6324,
+    "global_null_holm_fwer": 0.0444,
+    "global_null_bh_fwer": 0.0452,
+    "mixed_unadjusted_fdr": 0.1302,
+    "mixed_bh_fdr": 0.0371,
+    "mixed_holm_fdr": 0.0119,
+    "mixed_bh_power": 0.7292,
+    "mixed_holm_power": 0.5821
+  },
+  "figures": [
+    "outputs/figures/peeking_fpr_comparison.png",
+    "outputs/figures/cuped_variance_reduction.png",
+    "outputs/figures/bayesian_posterior_expected_loss.png"
+  ]
+}
